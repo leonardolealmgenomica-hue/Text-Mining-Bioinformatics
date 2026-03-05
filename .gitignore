@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+build/
+dist/
+*.egg-info/
+
+# Data & Jupyter
+.ipynb_checkpoints
+*.csv
+*.xlsx
+*.parquet
+*.json
+!example.json
+
+# Logs & Visualization
+*.log
+*.png
+*.pdf
+*.svg
+
+# OS
+.DS_Store
+Thumbs.db
